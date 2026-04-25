@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+dev-server.log
+dev-server.err
+dev-screens/
+.chrome-profile/
+chrome-render.log
